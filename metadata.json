@@ -1,0 +1,5 @@
+{
+  "name": "HoneyRoi Coffee Fortune",
+  "description": "A daily coffee fortune application that recommends specific coffee blends based on the user's mood and a selected fortune card.",
+  "requestFramePermissions": []
+}
